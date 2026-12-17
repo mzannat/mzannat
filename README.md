@@ -3,7 +3,6 @@
 ### Computational Biophysics Researcher | Molecular Dynamics Simulation
 
 I am a Physics graduate from the University of Barishal, Bangladesh, currently working as a Research Assistant at the ComBioMol Lab.
-
 My research focuses on computational biophysics, molecular dynamics simulations, antimicrobial peptides, and protein-membrane interactions. I am particularly interested in understanding molecular-level mechanisms underlying membrane disruption and exploring computational approaches for drug discovery.
 
 ## Research Interests
