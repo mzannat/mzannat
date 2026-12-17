@@ -55,5 +55,7 @@ My Master's thesis investigates the oligomerization behavior, membrane interacti
 - AI/ML Applications in Biophysics
 
 ## Connect With Me
-- LinkedIn: [in/miftahulzannatoishi]
+- LinkedIn: [www.linkedin.com/in/
+miftahulzannatoishi
+]
 - Email: [mzannat20.phy@bu.ac.bd]
